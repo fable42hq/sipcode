@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Sip Code | Find your seasonal sip</title>
+<meta name="description" content="Sip Code maps the specialty drinks worth crossing the neighborhood for. Starting in Brooklyn. Join the list to hear when it's live.">
+<link rel="canonical" href="https://sipcode.co/">
+<meta name="theme-color" content="#FFE7A3">
+<meta property="og:title" content="Sip Code | Find your seasonal sip">
+<meta property="og:description" content="A map of the specialty drinks worth crossing the neighborhood for. Starting in Brooklyn.">
+<meta property="og:image" content="https://sipcode.co/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sip Code. Find your seasonal sip.">
+<meta property="og:url" content="https://sipcode.co/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sip Code | Find your seasonal sip">
+<meta name="twitter:description" content="A map of the specialty drinks worth crossing the neighborhood for. Starting in Brooklyn.">
+<meta name="twitter:image" content="https://sipcode.co/share.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/Fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Jost-400.woff2" as="font" type="font/woff2" crossorigin>
+<script src="site-config.js"></script>
+<script>
+  (function () {
+    var c = window.SITE_CONFIG || {};
+    var ga = String(c.GA_ID || "").trim();
+    if (ga) {
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(ga);
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", ga);
+    }
+    var px = String(c.META_PIXEL_ID || "").trim();
+    if (px) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq("init", px);
+      fbq("track", "PageView");
+    }
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sipcode.co/#website",
+      "url": "https://sipcode.co/",
+      "name": "Sip Code",
+      "description": "A map of the specialty drinks worth crossing the neighborhood for. Starting in Brooklyn."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://sipcode.co/#organization",
+      "name": "Sip Code",
+      "url": "https://sipcode.co/",
+      "logo": "https://sipcode.co/favicon-512.png",
+      "sameAs": [
+        "https://www.instagram.com/yoursipcode/",
+        "https://www.tiktok.com/@yoursipcode"
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  @font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Jost"; src: url("fonts/Jost-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Jost"; src: url("fonts/Jost-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "Jost"; src: url("fonts/Jost-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
+  :root {
+    --cobalt: #1017D9;
+    --cobalt-deep: #0A0F8F;
+    --butter: #FFE7A3;
+    --foam: #FFFBF2;
+    --espresso: #2B1E17;
+    --roast: #4A3B30;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Jost", system-ui, -apple-system, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--butter); }
+  body {
+    font-family: var(--sans);
+    color: var(--espresso);
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--cobalt); }
+  a:hover { color: var(--cobalt-deep); }
+  :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; }
+
+  .top {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 24px 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+  }
+  .social {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2px solid var(--cobalt);
+    color: var(--cobalt);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+  }
+  .social:hover { background: var(--cobalt); color: var(--butter); transform: translateY(-2px); }
+
+  .stage {
+    flex: 1 0 auto;
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .chip {
+    position: absolute;
+    font-weight: 600;
+    font-size: 17px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(43, 30, 23, 0.10);
+    white-space: nowrap;
+    animation: float 5s ease-in-out infinite;
+  }
+  .chip-ube { left: 4%; top: 14%; --r: -6deg; background: #E4DAF4; color: #5B3F95; }
+  .chip-butter { left: 9%; top: 48%; --r: 5deg; background: #EEDFCC; color: #6E4A2E; animation-delay: -1.5s; }
+  .chip-sesame { left: 2%; top: 78%; --r: -3deg; background: var(--foam); color: var(--espresso); animation-delay: -3s; }
+  .chip-cardamom { right: 4%; top: 18%; --r: 6deg; background: #F8DCCD; color: #9A3B18; animation-delay: -0.8s; }
+  .chip-hibiscus { right: 8%; top: 52%; --r: -5deg; background: #F7D6DA; color: #8E2B3A; animation-delay: -2.4s; }
+  .chip-leaving { right: 3%; top: 80%; --r: 3deg; background: var(--foam); color: var(--cobalt); animation-delay: -4s; }
+
+  main {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    padding: 24px 0 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    text-align: center;
+  }
+  .figure { height: 280px; width: auto; max-width: 100%; }
+  h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(44px, 8vw, 68px);
+    line-height: 1.02;
+    color: var(--cobalt);
+  }
+  .lede { margin: 0; font-size: 20px; line-height: 1.55; max-width: 500px; }
+  .lede strong { display: block; font-weight: 600; color: var(--cobalt); }
+  .lede em { font-family: var(--serif); font-style: italic; font-weight: 600; }
+
+  form {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: var(--foam);
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(16, 23, 217, 0.12);
+  }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  form input[type="email"] {
+    flex: 1 1 220px;
+    min-height: 52px;
+    border: 0;
+    background: transparent;
+    font-family: var(--sans);
+    font-size: 18px;
+    color: var(--espresso);
+    padding: 0 14px;
+    border-radius: 12px;
+  }
+  form input[type="email"]::placeholder { color: #8A7B6E; }
+  form input[type="email"]:focus { outline: none; box-shadow: inset 0 0 0 2px var(--butter); }
+  form button {
+    flex: 1 0 auto;
+    min-height: 52px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--cobalt);
+    color: var(--foam);
+    font-family: var(--sans);
+    font-weight: 600;
+    font-size: 17px;
+    padding: 0 26px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+  }
+  form button:hover { background: var(--cobalt-deep); transform: translateY(-1px); }
+  form button:disabled { opacity: 0.7; cursor: wait; transform: none; }
+  .note { margin: 0; font-size: 15px; color: var(--roast); }
+  .success {
+    width: 100%;
+    max-width: 500px;
+    background: var(--foam);
+    border-radius: 20px;
+    padding: 22px 24px;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--cobalt);
+  }
+  .success span { display: block; margin-top: 6px; font-family: var(--sans); font-weight: 400; font-size: 16px; color: var(--roast); }
+  .error { margin: 0; font-size: 15px; color: #8E2B3A; }
+
+  .marquee { background: var(--cobalt); color: var(--butter); padding: 18px 0; overflow: hidden; white-space: nowrap; }
+  .track {
+    display: inline-flex;
+    gap: 40px;
+    padding-right: 40px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 22px;
+    animation: marquee 36s linear infinite;
+  }
+
+  .rise { animation: rise 0.8s ease-out both; }
+  .d1 { animation-delay: 0.15s; }
+  .d2 { animation-delay: 0.3s; }
+  .d3 { animation-delay: 0.45s; }
+
+  @keyframes float { 0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); } 50% { transform: translateY(-16px) rotate(var(--r, 0deg)); } }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+  @media (max-width: 900px) { .chip { display: none; } }
+  @media (max-width: 520px) {
+    .top { padding-top: 20px; }
+    .figure { height: 220px; }
+    .lede { font-size: 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .chip, .track, .rise { animation: none; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="social" data-link="INSTAGRAM_URL" href="https://www.instagram.com/yoursipcode/" aria-label="Sip Code on Instagram">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+  </a>
+  <a class="social" data-link="TIKTOK_URL" href="https://www.tiktok.com/@yoursipcode" aria-label="Sip Code on TikTok">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.4 4.6 5 5"/></svg>
+  </a>
+</header>
+
+<div class="stage">
+  <span class="chip chip-ube" aria-hidden="true">Ube coconut latte</span>
+  <span class="chip chip-butter" aria-hidden="true">Brown butter latte</span>
+  <span class="chip chip-sesame" aria-hidden="true">Black sesame latte</span>
+  <span class="chip chip-cardamom" aria-hidden="true">Orange cardamom</span>
+  <span class="chip chip-hibiscus" aria-hidden="true">Hibiscus</span>
+  <span class="chip chip-leaving" aria-hidden="true">Leaving soon</span>
+
+  <main>
+    <img class="figure" src="logo.svg" alt="Sip Code walking figure with a stack of three cups for a head" width="156" height="280">
+    <h1 class="rise">Find your seasonal sip.</h1>
+    <p class="lede rise d1">A map of the specialty drinks worth crossing the neighborhood for.<strong>Starting in Brooklyn. Your <em>sip</em> code is&nbsp;next.</strong></p>
+
+    <form id="signup" class="rise d2" novalidate>
+      <label class="sr-only" for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+      <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Join the list</button>
+    </form>
+    <div class="success" data-success hidden tabindex="-1">You're on the list.<span>We'll email you when Sip Code goes live.</span></div>
+    <p class="error" data-failure hidden role="alert">That didn't go through. Check your email and try again.</p>
+    <p class="note rise d3" data-note>One email when we launch. No spam.</p>
+  </main>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>brown butter latte</span><span>✶</span><span>ube coconut</span><span>✶</span><span>orange cardamom</span><span>✶</span><span>maple oat</span><span>✶</span><span>hibiscus cold brew</span><span>✶</span><span>black sesame</span><span>✶</span><span>honey lavender</span><span>✶</span><span>pistachio rose</span><span>✶</span>
+    <span>brown butter latte</span><span>✶</span><span>ube coconut</span><span>✶</span><span>orange cardamom</span><span>✶</span><span>maple oat</span><span>✶</span><span>hibiscus cold brew</span><span>✶</span><span>black sesame</span><span>✶</span><span>honey lavender</span><span>✶</span><span>pistachio rose</span><span>✶</span>
+  </div>
+</div>
+
+<script>
+  const config = window.SITE_CONFIG || {};
+
+  document.querySelectorAll("[data-link]").forEach((a) => {
+    const url = config[a.getAttribute("data-link")];
+    if (url) a.href = url;
+  });
+
+  const form = document.querySelector("#signup");
+  const email = form.elements.email;
+  const success = document.querySelector("[data-success]");
+  const failure = document.querySelector("[data-failure]");
+  const note = document.querySelector("[data-note]");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const button = form.querySelector("[type='submit']");
+    if (button.disabled) return;
+    failure.hidden = true;
+
+    const value = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+      failure.textContent = "That email doesn't look right. Give it another look.";
+      failure.hidden = false;
+      email.focus();
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = "Joining...";
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: config.FORM_ACCESS_KEY,
+          subject: "New Sip Code signup",
+          from_name: "Sip Code",
+          email: value,
+          source: "sipcode.co waitlist",
+          botcheck: form.elements.botcheck.checked
+        })
+      });
+      const result = await response.json();
+      if (!response.ok || result.success !== true) throw new Error("Signup failed");
+      if (typeof gtag === "function") gtag("event", "sign_up", { method: "waitlist" });
+      if (typeof fbq === "function") fbq("track", "Lead", { content_name: "waitlist" });
+      form.hidden = true;
+      note.hidden = true;
+      success.hidden = false;
+      success.focus();
+    } catch (error) {
+      failure.textContent = "That didn't go through. Check your email and try again.";
+      failure.hidden = false;
+      button.disabled = false;
+      button.textContent = "Join the list";
+    }
+  });
+</script>
+</body>
+</html>
